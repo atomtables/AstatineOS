@@ -96,6 +96,7 @@ source: this video
 ](https://github.com/user-attachments/assets/ee901f82-855e-4e51-b9af-d2928efd9f21
 )
 
+## this project is still active!!! i just need to wait to get a more powerful laptop than a 2012 macbook air, and also work out the backups for my projects folder...also i'm a bit locked in with xcode right now, so we'll be right back.
 
 
 
